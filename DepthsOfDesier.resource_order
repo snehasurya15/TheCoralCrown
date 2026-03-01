@@ -1,0 +1,22 @@
+{
+  "FolderOrderSettings":[
+    {"name":"Objects","order":2,"path":"folders/Objects.yy",},
+    {"name":"Sprites","order":1,"path":"folders/Sprites.yy",},
+  ],
+  "ResourceOrderSettings":[
+    {"name":"oCrown","order":4,"path":"objects/oCrown/oCrown.yy",},
+    {"name":"oMerman","order":1,"path":"objects/oMerman/oMerman.yy",},
+    {"name":"oShark","order":2,"path":"objects/oShark/oShark.yy",},
+    {"name":"oUI","order":5,"path":"objects/oUI/oUI.yy",},
+    {"name":"Room_Level2","order":4,"path":"rooms/Room_Level2/Room_Level2.yy",},
+    {"name":"Room_Level3","order":6,"path":"rooms/Room_Level3/Room_Level3.yy",},
+    {"name":"Room_Level4","order":7,"path":"rooms/Room_Level4/Room_Level4.yy",},
+    {"name":"Room_Level5","order":8,"path":"rooms/Room_Level5/Room_Level5.yy",},
+    {"name":"Marina","order":9,"path":"sounds/Marina/Marina.yy",},
+    {"name":"sBackground","order":6,"path":"sprites/sBackground/sBackground.yy",},
+    {"name":"sBackground1","order":5,"path":"sprites/sBackground1/sBackground1.yy",},
+    {"name":"sCrown","order":4,"path":"sprites/sCrown/sCrown.yy",},
+    {"name":"sMerman","order":1,"path":"sprites/sMerman/sMerman.yy",},
+    {"name":"sShark","order":2,"path":"sprites/sShark/sShark.yy",},
+  ],
+}
